@@ -91,7 +91,7 @@ Olá! Me chamo Henrique José Tezzei da Silva, tenho 19 anos e sou natural de S�
 
 <p align="left">
   <img
-    src="https://github-stats-extended.vercel.app/api?username=EoRyue&custom_title=Desempenho&show_icons=true&include_all_commits=true&theme=tokyonight"
+    src="https://github-stats-extended.vercel.app/api?username=EoRyue&rank_icon=github&include_all_commits=true&theme=tokyonight"
     height="220"
     align="top"
   />
